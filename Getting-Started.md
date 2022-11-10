@@ -11,3 +11,9 @@ $ docker compose up
 ```
 
 By default, the frontend of the application should accessible on port 3000, while MongoDB is accessible on port 27017.
+
+# Rebuilding From Scratch
+
+```
+docker-compose up --build --force-recreate
+```

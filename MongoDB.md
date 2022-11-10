@@ -1,4 +1,24 @@
-# MongoDB Database Design
+# MongoDB
+
+## Accessing the MongoDB Shell
+
+If you followed the instructions on the Getting Started page, you can access the MongoDB shell with the following command:
+
+```
+$ docker exec -it mongo mongosh
+```
+
+## Running a Script
+
+To run a script located in the /scripts directory, you can use the following command:
+
+```
+> load( "scripts/index.js" )
+```
+
+
+# Old Notes
+
 
 ## Run MongoDB Shell in Docker
 
