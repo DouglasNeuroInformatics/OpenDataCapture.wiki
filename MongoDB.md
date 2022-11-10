@@ -1,27 +1,11 @@
 # MongoDB Database Design
 
-## About
-
-As I went through learning about these concepts, I explored how they will apply to the data we are going to store. For this reason, I sometimes give examples of commands in the mongo shell to see how different data structures will affect sample data, overly simplified but qualitatively similar to that in our planned database. Briefly, I provide the commands to setup a docker container with mongodb and enter the mongo shell. 
-
-I formatted commands using the nano editor, which will be installed and set as the default editor with the commands below. To enter the editor from the mongo shell, you can use the command `edit method()`. Then, you can format the arguments from nano (or I assume any other editor).
-
-When no prompt is specified (i.e., `$` or `databasePlanning>`), it is assumed the command was entered using the above method.
-
-## Setup 
-
-### Run MongoDB Shell in Docker
+## Run MongoDB Shell in Docker
 
 ```
 $ docker run --rm --name mongodb -d -p 27017:27017 mongo
 $ docker exec mongodb bash -c "apt-get update && apt-get install -y nano"
 $ docker exec --env EDITOR=nano -it mongodb mongosh
-```
-
-### Switch to New Database
-
-```
-test> use databasePlanning
 ```
 
 ## Schemas
